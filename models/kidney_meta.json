@@ -1,0 +1,127 @@
+{
+  "disease": "kidney",
+  "title": "Chronic Kidney Disease",
+  "model": "Logistic Regression",
+  "features": {
+    "age": {
+      "min": 2.0,
+      "max": 90.0,
+      "median": 55.0
+    },
+    "bp": {
+      "min": 50.0,
+      "max": 180.0,
+      "median": 80.0
+    },
+    "sg": {
+      "min": 1.005,
+      "max": 1.025,
+      "median": 1.02
+    },
+    "al": {
+      "min": 0.0,
+      "max": 5.0,
+      "median": 0.0
+    },
+    "su": {
+      "min": 0.0,
+      "max": 5.0,
+      "median": 0.0
+    },
+    "rbc": {
+      "min": 0.0,
+      "max": 1.0,
+      "median": 0.0
+    },
+    "pc": {
+      "min": 0.0,
+      "max": 1.0,
+      "median": 0.0
+    },
+    "pcc": {
+      "min": 0.0,
+      "max": 1.0,
+      "median": 0.0
+    },
+    "ba": {
+      "min": 0.0,
+      "max": 1.0,
+      "median": 0.0
+    },
+    "bgr": {
+      "min": 22.0,
+      "max": 490.0,
+      "median": 121.0
+    },
+    "bu": {
+      "min": 1.5,
+      "max": 391.0,
+      "median": 42.0
+    },
+    "sc": {
+      "min": 0.4,
+      "max": 76.0,
+      "median": 1.3
+    },
+    "sod": {
+      "min": 4.5,
+      "max": 163.0,
+      "median": 138.0
+    },
+    "pot": {
+      "min": 2.5,
+      "max": 47.0,
+      "median": 4.4
+    },
+    "hemo": {
+      "min": 3.1,
+      "max": 17.8,
+      "median": 12.649999999999999
+    },
+    "pcv": {
+      "min": 9.0,
+      "max": 54.0,
+      "median": 40.0
+    },
+    "wbcc": {
+      "min": 2200.0,
+      "max": 26400.0,
+      "median": 8000.0
+    },
+    "rbcc": {
+      "min": 2.1,
+      "max": 8.0,
+      "median": 4.8
+    },
+    "htn": {
+      "min": 0.0,
+      "max": 1.0,
+      "median": 0.0
+    },
+    "dm": {
+      "min": 0.0,
+      "max": 1.0,
+      "median": 0.0
+    },
+    "cad": {
+      "min": 0.0,
+      "max": 1.0,
+      "median": 0.0
+    },
+    "appet": {
+      "min": 0.0,
+      "max": 1.0,
+      "median": 0.0
+    },
+    "pe": {
+      "min": 0.0,
+      "max": 1.0,
+      "median": 0.0
+    },
+    "ane": {
+      "min": 0.0,
+      "max": 1.0,
+      "median": 0.0
+    }
+  }
+}

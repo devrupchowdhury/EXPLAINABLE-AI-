@@ -1,0 +1,13 @@
+Disease,Model,CV ROC-AUC,Accuracy,Precision,Recall,F1,ROC-AUC
+diabetes,Logistic Regression,0.844,0.734,0.603,0.704,0.65,0.813
+diabetes,Random Forest,0.824,0.747,0.623,0.704,0.661,0.831
+diabetes,XGBoost,0.801,0.76,0.673,0.611,0.641,0.821
+heart,Logistic Regression,0.889,0.787,0.763,0.879,0.817,0.871
+heart,Random Forest,0.884,0.82,0.775,0.939,0.849,0.906
+heart,XGBoost,0.857,0.787,0.75,0.909,0.822,0.847
+breast_cancer,Logistic Regression,0.995,0.974,0.976,0.952,0.964,0.995
+breast_cancer,Random Forest,0.99,0.974,1.0,0.929,0.963,0.998
+breast_cancer,XGBoost,0.994,0.956,1.0,0.881,0.937,0.994
+kidney,Logistic Regression,1.0,0.975,1.0,0.96,0.98,1.0
+kidney,Random Forest,1.0,1.0,1.0,1.0,1.0,1.0
+kidney,XGBoost,0.998,1.0,1.0,1.0,1.0,1.0
